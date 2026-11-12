@@ -1,45 +1,4 @@
-# Creates study_set_28.xlsx: the snowballing references that were never screened (appendix, editor point E3)
-#
-# Why: the editor (GitHub issue #3 of META-CMP/red-revision, E3) asks why Coibion (2012) and
-#   Iacoviello (2005) are not in the sample. Step 2 of data/snowballing/compare_with_our_dataset.R
-#   compared the 406 snowball references with merged_EL_GS_no_duplicates.csv, the file of the
-#   database search before the abstract screening, and dropped every reference that matched one
-#   of its records (58 of the 324 references left after step 1). 28 of these 58 had never been
-#   screened: 3 had been removed before the abstract screening for a missing abstract (Coibion
-#   2012, Ball 1994, Sims 2002) and 25 were in ASReview but had not been labelled before the
-#   stopping rule. Step 1 also dropped Romer and Romer (1994), not labelled before the stopping
-#   rule either, by a false match with Romer and Romer (1989). In total, 29 references were never
-#   screened (trace of 4 November 2026, matching the titles with the ASReview exports).
-#   Wong (2021), the 30th reference of Franz's list, was screened: its ASReview record (record_id
-#   7848) was excluded by screener 2 (note 220) and not seen by screener 1; step 2 matched it to a
-#   second record of 2019 without a full abstract, which was removed before the screening.
-# Row 32 (added on 4 November 2026, after the first run of this script): Olivei and Tenreyro (2007),
-#   AER, record 46LKC57R of study_set_11.xlsx (Excel row 6). Both screeners labelled it relevant at
-#   title and abstract, but in the full text screening it was excluded with the reason
-#   "master thesis?" (rid1 ph), although master_bachelor_thesis = 0 and the paper is an AER article.
-#   It is re-screened here. study_set_28.xlsx already existed, so Dani pastes this row from the row
-#   file instead of running the script again.
-# What: one row per reference (30) plus Iacoviello (2005), with the columns of study_set_27.xlsx,
-#   so that the full text screening is recorded as in the other study sets: included (0/1),
-#   reason_for_exclusion (codes of GitHub issue META-CMP/data#37, e.g. no_se,
-#   no_relevant_effect_sizes, wrong_response_variable, wrong_shock_variable, effect_size_unclear,
-#   no_comparable_effect_sizes, no_original_estimate, shock_size_unclear), rid1, rid2, ...
-#   Hint columns at the end (only for the screening, not part of the study set format):
-#   relevance_title_abstract (title and abstract judgement of notes_referee, Part C, Table 3),
-#   group_franz (Franz's preliminary check), not_screened_because and snowball_step.
-# Keys: the study keys are the Zotero keys of Snowballing.csv (column Key), as in study_set_27.
-#   No key is generated. For Iacoviello (2005), the key of its AER record in the database search
-#   (P7JNJ2KA, ASReview record_id 3092). make_zotero_key() at the end is only needed for a paper
-#   without a Zotero key.
-# record_id: row of the reference in Snowballing.csv; for Iacoviello, its ASReview record_id; for
-#   Olivei and Tenreyro, its record_id in study_set_11 (986).
-# PDFs: saved by BibtexKey in the OneDrive folder "Full text download/PDFs/appendix_snowballing",
-#   online appendices as BibtexKey_appendix.pdf. The PDF columns are filled as in the Anleitung Full
-#   Text Download (PDF_source, access_date, personal_id, notes_PDF_download with the codes
-#   biblio_edit, biblio_edit_newer and pay): the published version (open access or through UAM) or,
-#   if it could not be obtained, the latest working paper (most_recent_version_available = 0).
-# Output: data/study_search/database_search/processed/post_AS/packages_for_full_text_download/study_set_28.xlsx
-#   The script stops if the file already exists, so it never overwrites the screening.
+# Creates study_set_28.xlsx: the snowballing references that were never screened
 
 # Load required libraries ----
 library(dplyr)
@@ -93,7 +52,7 @@ keys_never_screened <- c(
   "9TQK54WH", # Jeenas (2023), working paper
   "ECWH377I", # Rey (2015), NBER WP
   "RI5T7ZIA", # Romer and Romer (1994), JME
-  "VFDHXQ5G"  # Wong (2021), Princeton WP (in Franz's list; screened by screener 2 only, see the header)
+  "VFDHXQ5G"  # Wong (2021), Princeton WP
 )
 key_iacoviello <- "P7JNJ2KA" # Iacoviello (2005), AER, record of the database search
 key_olivei <- "46LKC57R" # Olivei and Tenreyro (2007), AER, record of study_set_11
@@ -190,7 +149,7 @@ study_set$`item type`[olivei] <- "journalArticle"
 study_set$doi[olivei] <- "10.1257/aer.97.3.636"
 study_set$url[olivei] <- "https://doi.org/10.1257/aer.97.3.636"
 
-# PDF retrieval (3 November 2026; Iacoviello on 9 October 2026) ----
+# PDF retrieval (3 November 2026) ----
 # PDF_source: DOI link for the PDFs downloaded through UAM, otherwise the URL of the open copy.
 # most_recent_version_available: 1 if the saved PDF is the published version (or the version of
 # the record), 0 if it is an earlier working paper because the published version could not be
@@ -227,53 +186,12 @@ pdf_info <- tibble::tribble(
   "ECWH377I", "https://www.nber.org/system/files/working_papers/w21162/w21162.pdf", 1, "NBER WP 21162 (2015), the version of the record. The 2013 Jackson Hole proceedings version is free at https://www.kansascityfed.org/documents/4575/2013Rey.pdf but could not be downloaded automatically.",
   "RI5T7ZIA", NA, 0, "pay. Not in open access (Google, Google Scholar) and not available through UAM: requested by interlibrary loan. JME 1994, 34(1), 75-88.",
   "VFDHXQ5G", "https://jfhoude.wiscweb.wisc.edu/wp-content/uploads/sites/769/2019/09/Arlene-Wong-refinancing.pdf", 0, "Draft of February 2019. The record is Princeton WP 2021-57 (March 2021), whose PDF link is broken.",
-  "P7JNJ2KA", "Author's website (RED/papers_snow)", 1, "Published version (AER 2005).",
+  "P7JNJ2KA", "Author's website", 1, "Published version (AER 2005).",
   "46LKC57R", "https://doi.org/10.1257/aer.97.3.636", 1, "biblio_edit_newer (citation columns of the published version). Published version (AER 2007), copied from the project folder PDFs/PDFs (Olivei_2007_the.pdf). The PDF_source in study_set_11 was LSE eprints 3742, which is CEP Discussion Paper 725 (May 2006)."
 )
 pdf_info$access_date <- as.Date(ifelse(pdf_info$key == "P7JNJ2KA", "2026-10-09",
                                        ifelse(pdf_info$key == "46LKC57R", "2026-11-04", "2026-11-03")))
 pdf_info$not_available <- ifelse(pdf_info$key == "RI5T7ZIA", 1, 0)
-
-# Hints for the full text screening ----
-# relevance_title_abstract: notes_referee, Part C, Table 3 (title and abstract only, except Coibion).
-# group_franz: Franz's preliminary eligibility check.
-# not_screened_because and snowball_step: why the reference was never screened and which step
-# of compare_with_our_dataset.R dropped it.
-hints <- tibble::tribble(
-  ~key, ~relevance_title_abstract, ~group_franz, ~not_screened_because, ~snowball_step,
-  "AW6NQTYM", "Relevant (eligible in the full text)", "likely eligible", "missing abstract", 2,
-  "I5DA9ZL3", "No: loan-level credit", "likely not eligible", "stopping rule", 2,
-  "79C4XIP5", "No: policy preferences", "need a closer look", "stopping rule", 2,
-  "YNIZB5V5", "No: policy rule", "likely not eligible", "stopping rule", 2,
-  "VJZLCB7P", "Relevant: high-frequency shocks, euro area (forward-guidance news: check that it counts as conventional)", "need a closer look", "stopping rule", 2,
-  "YAMB46GA", "No: financial markets", "likely not eligible", "stopping rule", 2,
-  "IJUXQH4K", "No: unconventional policy, review", "likely not eligible", "stopping rule", 2,
-  "ANSKI7DQ", "No: bank risk-taking", "likely not eligible", "stopping rule", 2,
-  "BRNRW6M6", "No: review", "need a closer look", "stopping rule", 2,
-  "NTTMPAGJ", "No: review", "likely not eligible", "stopping rule", 2,
-  "KSISI7N2", "No: policy process", "likely not eligible", "missing abstract", 2,
-  "9N5Y9K52", "Relevant: own estimates of monetary shocks", "likely eligible", "stopping rule", 2,
-  "PFF9ALRW", "No: HANK model, distribution", "need a closer look", "stopping rule", 2,
-  "6H59DTXI", "Relevant: price and output responses", "likely eligible", "stopping rule", 2,
-  "JVUKBCKA", "No: firm-level investment", "likely not eligible", "stopping rule", 2,
-  "CALC88QX", "Relevant: VAR responses and estimated model", "likely eligible", "stopping rule", 2,
-  "Q5B29XSG", "Unclear: factor model, several shocks", "need a closer look", "stopping rule", 2,
-  "23Y8QPAL", "Relevant: identified VARs", "likely eligible", "stopping rule", 2,
-  "4566G9CY", "No: theoretical model", "likely not eligible", "stopping rule", 2,
-  "DCUIAAUA", "No: inflation-unemployment trade-off statistic", "need a closer look", "stopping rule", 2,
-  "PRJHLDWH", "No: disinflation episodes", "likely not eligible", "missing abstract", 2,
-  "Z87XC3A6", "No: theory", "likely not eligible", "stopping rule", 2,
-  "WA994JPN", "Relevant: identified VAR", "likely eligible", "stopping rule", 2,
-  "TIA7F45U", "No: no monetary shock", "likely not eligible", "stopping rule", 2,
-  "9LRT5YTQ", "No: beliefs about policy", "likely not eligible", "stopping rule", 2,
-  "HT9XL53Z", "No: firm-level", "likely not eligible", "stopping rule", 2,
-  "9TQK54WH", "No: firm-level", "need a closer look", "stopping rule", 2,
-  "ECWH377I", "Unclear: mainly financial responses", "need a closer look", "stopping rule", 2,
-  "RI5T7ZIA", "Unclear: narrative episodes; check bands and shock size", "need a closer look", "stopping rule; dropped at step 1 by a false match with Romer and Romer (1989)", 1,
-  "VFDHXQ5G", "Not in Table 3. Abstract: household consumption and mortgage refinancing", "likely not eligible", "screened: excluded at title and abstract screening by screener 2 only (note 220); step 2 matched a 2019 record without a full abstract", 2,
-  "P7JNJ2KA", "Excluded at title and abstract screening by both screeners (note 202). Full text: Section I VAR, Figure 1, 90% bands (one model)", NA, "screened: excluded at title and abstract screening", NA,
-  "46LKC57R", "Relevant for both screeners at title and abstract. Full text: VAR with real GDP, GDP deflator and fed funds rate, 25 bp shocks, 95% and 80% bands (Figs. 1-13)", NA, "screened: full text in study_set_11 (Excel row 6), excluded with reason 'master thesis?' (rid1 ph), although master_bachelor_thesis = 0", NA
-)
 
 # Combine and add the empty columns of the study sets ----
 study_set <- study_set %>%
@@ -293,14 +211,12 @@ study_set <- study_set %>%
          finished = NA,
          additional = 1,
          `relevant_code based on abstract and title screening` = NA) %>%
-  left_join(hints, by = "key") %>%
   select(record_id, key, author, title, `publication year`, `publication title`, issue, volume,
          `item type`, `abstract note`, doi, url, BibtexKey, most_recent_version_available,
          not_available, retracted, duplicate, PDF_source, access_date, personal_id,
          master_bachelor_thesis, notes_PDF_download, included, reason_for_exclusion, rid1, rid2,
          appendix, doublecheck, `reason for doublecheck`, open_questions, finished, additional,
-         `relevant_code based on abstract and title screening`,
-         relevance_title_abstract, group_franz, not_screened_because, snowball_step)
+         `relevant_code based on abstract and title screening`)
 
 # Print the keys and Bibtex keys ----
 print(study_set %>% select(key, BibtexKey, most_recent_version_available), n = 32)

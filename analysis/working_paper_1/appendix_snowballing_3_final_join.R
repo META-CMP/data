@@ -1,4 +1,4 @@
-# Appendix (editor point E3): copy of data/final_join.R for the studies of study_set_28.xlsx that
+# Appendix: copy of data/final_join.R for the studies of study_set_28.xlsx that
 #   passed the full text screening. Only the JSON and IRF folders and the output file change.
 #   Next: appendix_snowballing_4_journal_matching.R.
 

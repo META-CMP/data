@@ -1,4 +1,4 @@
-# Appendix (editor point E3): copy of data/final_data_preparation_working_paper_1.R for the studies
+# Appendix: copy of data/final_data_preparation_working_paper_1.R for the studies
 #   of study_set_28.xlsx that passed the full text screening. Only the input and output files change,
 #   and the flag appendix_snowballing = 1 is added at the end. No step of the preparation depends on
 #   the other studies. Next: make_figure_correction_range_robust_23.R.

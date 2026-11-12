@@ -1,4 +1,4 @@
-# Appendix (editor point E3): copy of data/study_characteristics/journal_matching.R for the studies
+# Appendix: copy of data/study_characteristics/journal_matching.R for the studies
 #   of study_set_28.xlsx that passed the full text screening. Only the input and output files and
 #   the study set change. Next: appendix_snowballing_5_data_preparation.R.
 

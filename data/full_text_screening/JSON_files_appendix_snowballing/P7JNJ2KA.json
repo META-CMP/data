@@ -12,7 +12,7 @@
     },
     "impulse_and_response_variables": {
         "inttype": "lev_q_fed_funds",
-        "size": "1SD",
+        "size": "29bp",
         "axis_trans": false,
         "dep": "log_q_gap logdiff_q_deflator",
         "conf": "90",

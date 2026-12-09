@@ -169,13 +169,13 @@
                 "model_1": true,
                 "model_2": true,
                 "model_3": true,
-                "model_4": false
+                "model_4": true
         },
         "convent": {
                 "model_1": true,
                 "model_2": true,
                 "model_3": true,
-                "model_4": false
+                "model_4": true
         },
         "decomposition": false
     },

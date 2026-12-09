@@ -1,0 +1,121 @@
+outcome,method,bins,horizon,bin,bin_label,months,mean_n_estimates,median_cor_obs,median_cor_ak,months_ak_inside_obs_ci90,months_ak_inside_obs_ci95
+output,pearson,paper_bins,short run,1,z < -1,2,945,0.4221822397092096,0.38701721865803196,0,0
+output,pearson,paper_bins,short run,2,-1 <= z < 0,2,393.5,0.30901615507733604,0.33632778181896683,1,2
+output,pearson,paper_bins,short run,3,0 <= z < 1,2,249.5,-0.387240145439942,-0.4528581863653903,1,1
+output,pearson,paper_bins,short run,4,z >= 1,2,118,-0.5767470901088682,-0.5647852804116664,2,2
+output,pearson,paper_bins,medium run,1,z < -1,2,974,0.4311639226278521,0.35910267926264083,0,0
+output,pearson,paper_bins,medium run,2,-1 <= z < 0,2,363,0.29626748095104494,0.33593684526212253,2,2
+output,pearson,paper_bins,medium run,3,0 <= z < 1,2,164,-0.40551064856186403,-0.502728664467842,0,0
+output,pearson,paper_bins,medium run,4,z >= 1,2,33,-0.5926515350046553,-0.5073187290544432,2,2
+output,pearson,paper_bins,long run,1,z < -1,1,498,0.4633021062986393,0.3894400825320782,0,0
+output,pearson,paper_bins,long run,2,-1 <= z < 0,1,296,0.3585479985355178,0.324368122679977,1,1
+output,pearson,paper_bins,long run,3,0 <= z < 1,1,177,-0.4048659995197091,-0.39316981604074747,1,1
+output,pearson,paper_bins,long run,4,z >= 1,1,55,-0.5877671488622699,-0.6107224001667338,1,1
+output,pearson,six_bins,short run,1,z < -1.96,2,505.5,0.48018525217486063,0.4388417046379111,0,1
+output,pearson,six_bins,short run,2,-1.96 <= z < -1,2,439.5,0.3813502552456539,0.407137745882758,2,2
+output,pearson,six_bins,short run,3,-1 <= z < 0,2,393.5,0.30901615507733604,0.33632778181896683,1,2
+output,pearson,six_bins,short run,4,0 <= z < 1,2,249.5,-0.387240145439942,-0.4528581863653903,1,1
+output,pearson,six_bins,short run,5,1 <= z < 1.96,2,78,-0.5859838799926282,-0.6482507780734558,2,2
+output,pearson,six_bins,short run,6,z >= 1.96,1,74,-0.5618268687105139,-0.5771710519190368,1,1
+output,pearson,six_bins,medium run,1,z < -1.96,2,533.5,0.4891173910961437,0.4221668963403691,0,0
+output,pearson,six_bins,medium run,2,-1.96 <= z < -1,2,440.5,0.3975474166969569,0.40631418127133406,2,2
+output,pearson,six_bins,medium run,3,-1 <= z < 0,2,363,0.29626748095104494,0.33593684526212253,2,2
+output,pearson,six_bins,medium run,4,0 <= z < 1,2,164,-0.40551064856186403,-0.502728664467842,0,0
+output,pearson,six_bins,medium run,5,1 <= z < 1.96,2,22.5,-0.6155349437095545,-0.7805696750139177,2,2
+output,pearson,six_bins,medium run,6,z >= 1.96,1,14,-0.6088010693745284,-0.5829973487981422,1,1
+output,pearson,six_bins,long run,1,z < -1.96,1,259,0.5048182938600514,0.4463742551918003,0,0
+output,pearson,six_bins,long run,2,-1.96 <= z < -1,1,239,0.4422944039199591,0.3899210170157598,0,0
+output,pearson,six_bins,long run,3,-1 <= z < 0,1,296,0.3585479985355178,0.324368122679977,1,1
+output,pearson,six_bins,long run,4,0 <= z < 1,1,177,-0.4048659995197091,-0.39316981604074747,1,1
+output,pearson,six_bins,long run,5,1 <= z < 1.96,1,42,-0.6301758164651222,-0.6188305621240515,1,1
+output,pearson,six_bins,long run,6,z >= 1.96,1,13,-0.7104801061205135,-0.738285592912313,1,1
+output,spearman,paper_bins,short run,1,z < -1,2,945,0.9079765508502601,0.9009515818215255,2,2
+output,spearman,paper_bins,short run,2,-1 <= z < 0,2,393.5,0.8292502594109514,0.7650764951471615,1,1
+output,spearman,paper_bins,short run,3,0 <= z < 1,2,249.5,-0.798540165112946,-0.7826734923083825,2,2
+output,spearman,paper_bins,short run,4,z >= 1,2,118,-0.8765323504905242,-0.8749534023210113,2,2
+output,spearman,paper_bins,medium run,1,z < -1,2,974,0.8478446435522482,0.8331225538659791,2,2
+output,spearman,paper_bins,medium run,2,-1 <= z < 0,2,363,0.8553856403215805,0.7289522728513151,0,0
+output,spearman,paper_bins,medium run,3,0 <= z < 1,2,164,-0.7873887787368001,-0.7395847567753016,2,2
+output,spearman,paper_bins,medium run,4,z >= 1,2,33,-0.7470388558763381,-0.7230279826197081,2,2
+output,spearman,paper_bins,long run,1,z < -1,1,498,0.82961859707517,0.8725210151983689,1,1
+output,spearman,paper_bins,long run,2,-1 <= z < 0,1,296,0.8564223416464322,0.7533156943373208,0,0
+output,spearman,paper_bins,long run,3,0 <= z < 1,1,177,-0.8244189080421483,-0.7846950729968079,1,1
+output,spearman,paper_bins,long run,4,z >= 1,1,55,-0.8544985589556319,-0.9010830382660788,1,1
+output,spearman,six_bins,short run,1,z < -1.96,2,505.5,0.935625500085749,0.9278404346353932,2,2
+output,spearman,six_bins,short run,2,-1.96 <= z < -1,2,439.5,0.9871241641060319,0.9861646064372234,2,2
+output,spearman,six_bins,short run,3,-1 <= z < 0,2,393.5,0.8292502594109514,0.7650764951471615,1,1
+output,spearman,six_bins,short run,4,0 <= z < 1,2,249.5,-0.798540165112946,-0.7826734923083825,2,2
+output,spearman,six_bins,short run,5,1 <= z < 1.96,2,78,-0.9559591838388419,-0.9598980014302607,1,2
+output,spearman,six_bins,short run,6,z >= 1.96,1,74,-0.9483518001205392,-0.943519765723513,1,1
+output,spearman,six_bins,medium run,1,z < -1.96,2,533.5,0.8804297468335855,0.8647894400484837,2,2
+output,spearman,six_bins,medium run,2,-1.96 <= z < -1,2,440.5,0.9829221159645083,0.9820761575655923,2,2
+output,spearman,six_bins,medium run,3,-1 <= z < 0,2,363,0.8553856403215805,0.7289522728513151,0,0
+output,spearman,six_bins,medium run,4,0 <= z < 1,2,164,-0.7873887787368001,-0.7395847567753016,2,2
+output,spearman,six_bins,medium run,5,1 <= z < 1.96,2,22.5,-0.9672312915007488,-0.932384750268088,2,2
+output,spearman,six_bins,medium run,6,z >= 1.96,1,14,-0.43736263736263736,-0.6869748093398899,1,1
+output,spearman,six_bins,long run,1,z < -1.96,1,259,0.8640365880728796,0.9025577547297619,0,1
+output,spearman,six_bins,long run,2,-1.96 <= z < -1,1,239,0.9864514417801568,0.9825200597761048,1,1
+output,spearman,six_bins,long run,3,-1 <= z < 0,1,296,0.8564223416464322,0.7533156943373208,0,0
+output,spearman,six_bins,long run,4,0 <= z < 1,1,177,-0.8244189080421483,-0.7846950729968079,1,1
+output,spearman,six_bins,long run,5,1 <= z < 1.96,1,42,-0.9658723231771301,-0.9717469126382705,1,1
+output,spearman,six_bins,long run,6,z >= 1.96,1,13,-0.8280613060604979,-0.8291733822892831,1,1
+pricelevel,pearson,paper_bins,short run,1,z < -1,2,579,0.4823626769654822,0.4914227784450138,2,2
+pricelevel,pearson,paper_bins,short run,2,-1 <= z < 0,2,363,0.3933639314927526,0.3969938904853084,2,2
+pricelevel,pearson,paper_bins,short run,3,0 <= z < 1,2,317.5,-0.4221790166867048,-0.4154286129272817,2,2
+pricelevel,pearson,paper_bins,short run,4,z >= 1,2,392.5,-0.6051794906672066,-0.5617733270578473,1,1
+pricelevel,pearson,paper_bins,medium run,1,z < -1,2,720.5,0.49367520705400564,0.4624275574155906,0,1
+pricelevel,pearson,paper_bins,medium run,2,-1 <= z < 0,2,401.5,0.44481381724727415,0.38606555325361647,0,0
+pricelevel,pearson,paper_bins,medium run,3,0 <= z < 1,2,214,-0.40043230677760683,-0.44672332331570064,2,2
+pricelevel,pearson,paper_bins,medium run,4,z >= 1,2,135.5,-0.5306096069266412,-0.607598100424804,1,2
+pricelevel,pearson,paper_bins,long run,1,z < -1,1,588,0.4600283530660239,0.415107365876245,0,0
+pricelevel,pearson,paper_bins,long run,2,-1 <= z < 0,1,263,0.4250522444974035,0.3466209653268333,0,0
+pricelevel,pearson,paper_bins,long run,3,0 <= z < 1,1,107,-0.41550663346904093,-0.4297140230911887,1,1
+pricelevel,pearson,paper_bins,long run,4,z >= 1,1,56,-0.4998069437847195,-0.6367614941299921,0,0
+pricelevel,pearson,six_bins,short run,1,z < -1.96,2,249.5,0.5799561593635931,0.5671291913846748,2,2
+pricelevel,pearson,six_bins,short run,2,-1.96 <= z < -1,2,329.5,0.44151925594180075,0.4994493167628987,0,1
+pricelevel,pearson,six_bins,short run,3,-1 <= z < 0,2,363,0.3933639314927526,0.3969938904853084,2,2
+pricelevel,pearson,six_bins,short run,4,0 <= z < 1,2,317.5,-0.4221790166867048,-0.4154286129272817,2,2
+pricelevel,pearson,six_bins,short run,5,1 <= z < 1.96,2,186.5,-0.6638880835907883,-0.6082586720325386,1,1
+pricelevel,pearson,six_bins,short run,6,z >= 1.96,2,206,-0.6724453474281827,-0.6306556771721192,1,1
+pricelevel,pearson,six_bins,medium run,1,z < -1.96,2,325,0.5415773159266994,0.5368440805044165,2,2
+pricelevel,pearson,six_bins,medium run,2,-1.96 <= z < -1,2,395.5,0.5014530662339339,0.4686652962721932,1,1
+pricelevel,pearson,six_bins,medium run,3,-1 <= z < 0,2,401.5,0.44481381724727415,0.38606555325361647,0,0
+pricelevel,pearson,six_bins,medium run,4,0 <= z < 1,2,214,-0.40043230677760683,-0.44672332331570064,2,2
+pricelevel,pearson,six_bins,medium run,5,1 <= z < 1.96,2,70.5,-0.6519116260298363,-0.6504060956559954,2,2
+pricelevel,pearson,six_bins,medium run,6,z >= 1.96,2,65,-0.5803630438012344,-0.6927213849810455,2,2
+pricelevel,pearson,six_bins,long run,1,z < -1.96,1,292,0.5086324208102014,0.4715922899881519,1,1
+pricelevel,pearson,six_bins,long run,2,-1.96 <= z < -1,1,296,0.44425661764424246,0.4090496922665688,0,0
+pricelevel,pearson,six_bins,long run,3,-1 <= z < 0,1,263,0.4250522444974035,0.3466209653268333,0,0
+pricelevel,pearson,six_bins,long run,4,0 <= z < 1,1,107,-0.41550663346904093,-0.4297140230911887,1,1
+pricelevel,pearson,six_bins,long run,5,1 <= z < 1.96,1,25,-0.5882706300414718,-0.660603094907073,1,1
+pricelevel,pearson,six_bins,long run,6,z >= 1.96,1,31,-0.5392188866467129,-0.7002370033202701,1,1
+pricelevel,spearman,paper_bins,short run,1,z < -1,2,579,0.8813844172798453,0.8941261386549513,2,2
+pricelevel,spearman,paper_bins,short run,2,-1 <= z < 0,2,363,0.8243203852673764,0.7372708975761528,0,0
+pricelevel,spearman,paper_bins,short run,3,0 <= z < 1,2,317.5,-0.7669530373029068,-0.7524549999913511,1,2
+pricelevel,spearman,paper_bins,short run,4,z >= 1,2,392.5,-0.8041859524360795,-0.8409730405266918,1,2
+pricelevel,spearman,paper_bins,medium run,1,z < -1,2,720.5,0.8506642669760989,0.8781524782360068,1,2
+pricelevel,spearman,paper_bins,medium run,2,-1 <= z < 0,2,401.5,0.8297952746994395,0.7327997934320409,0,0
+pricelevel,spearman,paper_bins,medium run,3,0 <= z < 1,2,214,-0.716081500810368,-0.7550771716318905,2,2
+pricelevel,spearman,paper_bins,medium run,4,z >= 1,2,135.5,-0.6914955478043625,-0.8429490755301108,0,0
+pricelevel,spearman,paper_bins,long run,1,z < -1,1,588,0.8724400434845129,0.8965984417169529,1,1
+pricelevel,spearman,paper_bins,long run,2,-1 <= z < 0,1,263,0.8855999555126929,0.7724831979428652,0,0
+pricelevel,spearman,paper_bins,long run,3,0 <= z < 1,1,107,-0.8003900515912081,-0.8028643117822367,1,1
+pricelevel,spearman,paper_bins,long run,4,z >= 1,1,56,-0.5451613381645742,-0.8623756177611157,0,0
+pricelevel,spearman,six_bins,short run,1,z < -1.96,2,249.5,0.905925408539224,0.9200297919553064,2,2
+pricelevel,spearman,six_bins,short run,2,-1.96 <= z < -1,2,329.5,0.9809386722803946,0.9842480706612162,1,2
+pricelevel,spearman,six_bins,short run,3,-1 <= z < 0,2,363,0.8243203852673764,0.7372708975761528,0,0
+pricelevel,spearman,six_bins,short run,4,0 <= z < 1,2,317.5,-0.7669530373029068,-0.7524549999913511,1,2
+pricelevel,spearman,six_bins,short run,5,1 <= z < 1.96,2,186.5,-0.9743898967949822,-0.9784803540334643,2,2
+pricelevel,spearman,six_bins,short run,6,z >= 1.96,2,206,-0.853784153390835,-0.8732470740328167,2,2
+pricelevel,spearman,six_bins,medium run,1,z < -1.96,2,325,0.860644550093105,0.9083477082910014,0,1
+pricelevel,spearman,six_bins,medium run,2,-1.96 <= z < -1,2,395.5,0.9839265265974704,0.9828856207502236,2,2
+pricelevel,spearman,six_bins,medium run,3,-1 <= z < 0,2,401.5,0.8297952746994395,0.7327997934320409,0,0
+pricelevel,spearman,six_bins,medium run,4,0 <= z < 1,2,214,-0.716081500810368,-0.7550771716318905,2,2
+pricelevel,spearman,six_bins,medium run,5,1 <= z < 1.96,2,70.5,-0.9765205492455691,-0.9723557118261261,2,2
+pricelevel,spearman,six_bins,medium run,6,z >= 1.96,2,65,-0.7234895005524509,-0.8662356010355776,0,0
+pricelevel,spearman,six_bins,long run,1,z < -1.96,1,292,0.9085035508834196,0.922344161788119,1,1
+pricelevel,spearman,six_bins,long run,2,-1.96 <= z < -1,1,296,0.984970996473545,0.9856549900996172,1,1
+pricelevel,spearman,six_bins,long run,3,-1 <= z < 0,1,263,0.8855999555126929,0.7724831979428652,0,0
+pricelevel,spearman,six_bins,long run,4,0 <= z < 1,1,107,-0.8003900515912081,-0.8028643117822367,1,1
+pricelevel,spearman,six_bins,long run,5,1 <= z < 1.96,1,25,-0.9622368535863519,-0.9647249808640386,1,1
+pricelevel,spearman,six_bins,long run,6,z >= 1.96,1,31,-0.6504913912222426,-0.8649918103131448,0,0

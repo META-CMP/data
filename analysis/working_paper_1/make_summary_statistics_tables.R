@@ -286,7 +286,7 @@ table_data1 %>%
     format = "html",
     digits = 2,
     align = c("l", "l", "r"),
-    col.names = c("Variable", "Explanation", "Share in % / Mean"),
+    col.names = c("Variable", "Explanation", "Share of estimates in %"),
     caption = "Table 1: Description and summary statistics for moderator variables"
   ) %>%
   kable_styling(
@@ -365,7 +365,7 @@ table_data2 %>%
     format = "html",
     digits = 2,
     align = c("l", "l", "r"),
-    col.names = c("Variable", "Explanation", "Share in % / Mean"),
+    col.names = c("Variable", "Explanation", "Share of estimates in % / Mean"),
     caption = "Table 2: Description and summary statistics for other control variables"
   ) %>%
   kable_styling(

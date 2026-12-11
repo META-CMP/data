@@ -122,7 +122,7 @@ if (length(unique(study_set$BibtexKey)) == length(study_set$BibtexKey)) {
 # Made after the Bibtex keys, which never change, with the data on the first page of the PDFs.
 # biblio_edit: DOIs truncated or missing in Snowballing.csv (Willems, Santoro et al., Barnichon and
 #   Mesters, Benigno and Ricci, Sims and Zha); volume and issue missing (Cloyne et al.); item type
-#   journalArticle instead of handbook (Ramey).
+#   journalArticle instead of handbook (Ramey) and instead of workingPaper (Jeenas).
 # biblio_edit_newer: Sastry, whose published version (AEJ: Macroeconomics 2026) replaces the SSRN record.
 study_set$doi[study_set$key == "6H59DTXI"] <- "10.1016/j.euroecorev.2013.03.005"
 study_set$doi[study_set$key == "4566G9CY"] <- "10.1016/j.jmoneco.2014.07.009"
@@ -132,6 +132,7 @@ study_set$doi[study_set$key == "WA994JPN"] <- "10.1017/S136510050605019X"
 study_set$volume[study_set$key == "HT9XL53Z"] <- "21"
 study_set$issue[study_set$key == "HT9XL53Z"] <- "6"
 study_set$`item type`[study_set$key == "9N5Y9K52"] <- "handbook"
+study_set$`item type`[study_set$key == "9TQK54WH"] <- "workingPaper"
 sastry <- study_set$key == "9LRT5YTQ"
 study_set$`publication title`[sastry] <- "American Economic Journal: Macroeconomics"
 study_set$`publication year`[sastry] <- 2026
